@@ -4,8 +4,13 @@
   "version": "v4.0.1",
   "commit_sha": "e19de6f8f89855fe1ac4b0baa43f0239a674f5cc",
   "url": "https://github.com/martincostello/update-static-assets",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/martincostello/update-static-assets/v4.0.1/sha256-81660375d81791c405e5146717ca4dfdb53bbac8796e8aa91e23c9c887de99d8.tar.gz",
+    "sha256": "81660375d81791c405e5146717ca4dfdb53bbac8796e8aa91e23c9c887de99d8",
+    "size_bytes": 5647475
+  }
 }
